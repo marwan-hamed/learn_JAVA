@@ -12,14 +12,14 @@ body{
 }
 /*start of setting box*/
 .settings-box{
-position: fixed;
+position: fixed; 
 z-index: 5;
 background-color:#fff;
 width: 200px;
 min-height: 100vh;
 left: -200px;
 transition: 0.5s;
-border: 1px solid #EEE;
+
 }
 .settings-box.open{
     left: 0;
