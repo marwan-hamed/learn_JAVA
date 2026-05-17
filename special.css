@@ -1,0 +1,269 @@
+:root{
+    --main-color: #ff9800
+}
+body{
+    font-family: "Open Sans", sans-serif;
+}
+.container {
+    width: 1170px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin: auto;
+}
+/*start of setting box*/
+.settings-box{
+position: fixed;
+z-index: 5;
+background-color:#fff;
+width: 200px;
+min-height: 100vh;
+left: -200px;
+transition: 0.5s;
+border: 1px solid #EEE;
+}
+.settings-box.open{
+    left: 0;
+}
+.settings-box .toggle-settings{
+position: absolute;
+right:-40px;
+top: 100px;
+width: 20px;
+padding: 10px;
+background-color: #fff;
+cursor: pointer;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.settings-box .option-box{
+padding: 20px;
+text-align: center;
+background-color: #eee;
+margin: 10px;
+}
+.settings-box .option-box h4{
+margin: 0;
+color: #666;
+font-size: 13px;
+}
+.settings-box .option-box .colors-list{
+list-style: none;
+text-align: center;
+padding: 0;
+}
+.settings-box .option-box .colors-list li {
+width: 20px;
+height: 20px;
+color: #333;
+border-radius: 50%;
+cursor: pointer;
+background-color:#EEE;
+opacity: 0.5;
+display: inline-block;
+}
+.settings-box .option-box .colors-list li.Active{
+    opacity: 1;
+    border: 2px solid black
+}
+.settings-box .option-box .colors-list li:first-child{
+background-color: #ff9800
+}
+.settings-box .option-box .colors-list li:nth-child(2){
+background-color:#e91e63
+}
+.settings-box .option-box .colors-list li:nth-child(3){
+background-color:#009688
+}
+.settings-box .option-box .colors-list li:nth-child(4){
+background-color:#03A9f4
+}
+.settings-box .option-box .colors-list li:nth-child(5){
+background-color:#4caf50
+}
+.settings-box .random-background .yes,
+.settings-box .random-background .no{
+width: 60px;
+display: inline-block;
+background-color: var(--main-color);
+color: #eee
+margin-top : 20px;
+padding : 2px 2px;
+font-weight : bold;
+border-radius : 4px;
+cursor : pointer;
+opacity : .5;
+}
+.settings-box  .random-background span.Active{
+    opacity: 1;
+}
+
+/*end of setting box*/
+
+/*start of landing page*/
+.landing-page{
+    min-height: 100vh;
+    background-Image: url('images/02.jpg');
+    background-size: cover;
+    position: relative;
+    transition: 1s;
+}
+.landing-page .overlay{
+    background-color: rgba(0,0,0,.6);
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+.header-area{
+ position: relative;
+ z-index: 2;   
+ color: aliceblue;
+ display: flex;
+ padding: 10px;
+}
+.header-area .logo{
+    width: 300px;
+    padding: 15px;
+    font-size: 30px;
+    font-weight: bold;
+}
+.header-area .list{
+    list-style: none;
+    padding: 0;
+    width: 100%;
+    text-align: right;
+    padding-left: 0px;
+    padding-right: 20px;
+}
+.header-area .list li{
+    display: inline-block;
+    margin-left: 20px;
+    font-size: 20px;
+}
+.header-area .list li a{
+    color: aliceblue;
+    text-decoration: none;
+    transition: 0.5s;
+}
+.header-area .list li a:hover, 
+.header-area .list li a.active{
+color: var(--main-color);
+}
+
+.introduction-text{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform:translate(-50%,-50%);
+    z-index: 2;
+    color: aliceblue;
+    text-align: center;
+}
+.introduction-text h1{
+font-size: 34px;
+margin: 0 0 12px;
+}
+.introduction-text h1 span{
+color: var(--main-color);
+}
+.introduction-text p{
+    line-height: 1.6;
+    font-size: 25px;
+}
+/*End of landing page*/
+
+/*Start About us section*/
+.about-us{
+padding-bottom: 50px;
+padding-top: 50px;
+display: flex;
+}
+.about-us .info-box{
+flex: 1;
+
+}
+.about-us .info-box h2{ 
+font-weight: bold;
+font-size: 30px;
+color: var(--main-color);
+}
+.about-us .info-box p{
+line-height: 1.8;
+color: #767676;
+margin: 0;
+}
+.about-us .image-box{
+flex: 1;
+text-align: center;
+}
+.about-us .image-box img{
+width: 350px;
+}
+/*End About us section*/
+
+/*Start of skills*/
+.skills{
+padding-bottom: 50px;
+padding-top: 50px;
+background-color:#EEE;
+}
+.skills h2{
+font-weight: bold;
+font-size: 40px;
+color: var(--main-color);
+text-align: center;
+}
+.skills .skill-box {
+    background-color: white;
+    display: flex;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+.skills .skill-box .skill-name{
+font-weight: bold;
+width: 130px;
+text-align: center;
+line-height: 30px;
+}
+.skills .skill-box .skill-progress{
+height: 30px;
+width: calc(100% - 110px);
+background-color:#f6f6f6;
+border-radius: 6px;
+position: relative;
+overflow: hidden;
+}
+.skills .skill-box .skill-progress span {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 100%;
+    background-color: var(--main-color);
+    transition: all 0.5s;
+}
+.Gallery{
+    padding-bottom: 50px;
+    padding-top: 50px;
+    background-color:#fff;
+}
+.Gallery h2{
+font-weight: bold;
+font-size: 40px;
+color: var(--main-color);
+text-align: center;
+}
+.Gallery .image-box{
+    text-align: center;
+}
+.Gallery .image-box img{
+    width: 200px;
+    padding: 3px;
+    margin: 5px;
+    border: 3px solid;
+}
+/*End of skills*/
